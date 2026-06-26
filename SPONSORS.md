@@ -4,7 +4,7 @@ I'm Nicola Asuni (Tecnick.com LTD). For over 25 years I've built and maintained 
 
 - **Become a sponsor:** <https://github.com/sponsors/tecnickcom>
 - **Sponsors and backers:** the org profile page at <https://github.com/tecnickcom>, and
-  [BACKERS.md](BACKERS.md)
+  [BACKERS.md](https://github.com/tecnickcom/.github/blob/main/BACKERS.md)
 
 ---
 

@@ -8,8 +8,6 @@ Much of this is infrastructure that thousands of products and research pipelines
 
 ## Sponsors
 
-<!-- sponsors -->
-Your logo here. Be the first company to back this work. [Become a sponsor →](https://github.com/sponsors/tecnickcom)
-<!-- sponsors -->
+<!-- sponsors --><!-- sponsors -->
 
 Full sponsorship tiers and policy are in [SPONSORS.md](SPONSORS.md); the backers list is in [BACKERS.md](BACKERS.md). README placement starts at $100/month (logos from $250/month) and is subject to approval: after sponsoring, open an issue or email info@tecnick.com with your destination URL (and your SVG logo, for Silver and above), noting which project you rely on.

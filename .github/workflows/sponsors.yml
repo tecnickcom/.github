@@ -6,10 +6,6 @@ name: Update sponsors
 # Merging the PR is the MANUAL APPROVAL GATE: no name, avatar, or profile link goes live until
 # a human reviews it. Curated high-resolution company logos for the top tiers can still be
 # hand-edited in profile/README.md; this workflow only fills the avatar-based marker blocks.
-#
-# Setup: tecnickcom is a GitHub organization, so create a classic Personal Access Token with
-# read:user and read:org scopes, owned by an org owner, and store it as the repository secret
-# SPONSORS_TOKEN.
 
 on:
   schedule:

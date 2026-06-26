@@ -8,6 +8,11 @@ precedence.
 Contributions of all kinds are welcome: bug reports, bug fixes, documentation, new features,
 and refactors.
 
+> **Please open an issue first.** Opening an issue is the preferred way to contribute: describe the
+> bug or feature in detail and wait for feedback before any code is written. Some repositories also
+> **restrict pull requests to collaborators**, so for those an issue is the only way to propose a
+> change from the outside. A maintainer will review it and take it from there.
+
 ---
 
 ## Code of conduct
@@ -37,12 +42,20 @@ The more precise and reproducible the report, the faster it can be triaged.
 ## Proposing a feature
 
 Open an issue describing the use case and proposed interface before writing code, so the
-direction can be agreed first. Once accepted, follow the pull-request workflow below.
+direction can be agreed first. Once accepted, the change is delivered through the pull-request
+workflow below (by a collaborator on repositories where pull requests are restricted).
 
 ## Submitting a pull request
 
-1. Fork the repository and create a branch from `main`
-   (`fix/short-description` or `feature/short-description`).
+> Some repositories restrict pull requests to collaborators. If you are not a collaborator there,
+> please [open an issue](#reporting-a-bug) instead and a maintainer will take it from there.
+
+> **Sign the Contributor License Agreement (CLA).** All repositories are gated by the CLA Assistant
+> bot: on your first pull request it comments with a link to sign, and the pull request cannot be
+> merged until the CLA is signed.
+
+1. Create a branch from `main` (`fix/short-description` or `feature/short-description`). If you are
+   not a collaborator on a repository that accepts outside pull requests, fork it first.
 2. Make your change, following the project's coding standards (see its README).
 3. Add or update tests to cover the change.
 4. Run the project's quality checks locally and make sure they pass (each project documents how,

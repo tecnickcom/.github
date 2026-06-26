@@ -1,0 +1,61 @@
+name: Update sponsors
+
+# Refreshes the Sponsors and Backers blocks in profile/README.md (the org profile page,
+# rendered at github.com/tecnickcom) from GitHub Sponsors, and opens a PR.
+#
+# Merging the PR is the MANUAL APPROVAL GATE: no name, avatar, or profile link goes live until
+# a human reviews it. Curated high-resolution company logos for the top tiers can still be
+# hand-edited in profile/README.md; this workflow only fills the avatar-based marker blocks.
+#
+# Setup: tecnickcom is a GitHub organization, so create a classic Personal Access Token with
+# read:user and read:org scopes, owned by an org owner, and store it as the repository secret
+# SPONSORS_TOKEN.
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'   # weekly, Mondays 03:00 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sponsors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # Company sponsors ($100/mo and up) -> "sponsors" marker block.
+      - name: Generate sponsors block
+        uses: JamesIves/github-sponsors-readme-action@v1
+        with:
+          token: ${{ secrets.SPONSORS_TOKEN }}
+          file: profile/README.md
+          marker: sponsors
+          minimum: 10000          # value is in CENTS -> $100/mo
+          organization: true      # tecnickcom is a GitHub organization
+
+      # Individual backers (under $100/mo) -> "backers" marker block.
+      - name: Generate backers block
+        uses: JamesIves/github-sponsors-readme-action@v1
+        with:
+          token: ${{ secrets.SPONSORS_TOKEN }}
+          file: BACKERS.md
+          marker: backers
+          maximum: 9999           # value is in CENTS -> under $100/mo
+          organization: true      # tecnickcom is a GitHub organization
+
+      - name: Open pull request
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: chore/update-sponsors
+          delete-branch: true
+          commit-message: 'chore: refresh sponsors & backers from GitHub Sponsors'
+          title: 'chore: update sponsors & backers'
+          body: |
+            Automated refresh of `profile/README.md` from GitHub Sponsors.
+
+            **Review before merging** is the approval gate for any auto-listed name, avatar, or
+            profile link.
+          labels: sponsors

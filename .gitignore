@@ -1,0 +1,9 @@
+.vscode
+**/._*
+**/.#*
+**/.DS_Store
+**/.idea
+**/.vagrant
+**/*.bak
+**/*.tmp
+PLAN_*

@@ -7,9 +7,7 @@ Sponsor logos appear on the org profile page at <https://github.com/tecnickcom>.
 
 ## Backers
 
-<!-- backers -->
-No backers listed yet. [Become a backer →](https://github.com/sponsors/tecnickcom)
-<!-- backers -->
+<!-- backers --><!-- backers -->
 
 > The list above is kept up to date from GitHub Sponsors by the sponsors workflow; the
 > `<!-- backers -->` markers are its injection point.

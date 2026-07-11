@@ -1,6 +1,6 @@
 # Open Source by Tecnick.com LTD
 
-I'm Nicola Asuni (Tecnick.com LTD). For over 25 years I've built and maintained open-source software, now 60+ public repositories across PHP, Go, C, Python, R, and more, including **TCPDF** (installed 100M+ times), **tc-lib-pdf**, **TCExam**, **gogen**, and **VariantKey**.
+I'm Nicola Asuni (Tecnick.com LTD). For over 25 years I've built and maintained open-source software, now 60+ public repositories across PHP, Go, C, Python, R, and more, including **TCPDF** (installed 100M+ times), **tc-lib-pdf**, **TCExam**, **nurago**, and **VariantKey**.
 
 Much of this is infrastructure that thousands of products and research pipelines depend on every day. Sponsoring keeps it secure, standards-compliant, and maintained: closer to insurance on a dependency you already ship than to a donation.
 
